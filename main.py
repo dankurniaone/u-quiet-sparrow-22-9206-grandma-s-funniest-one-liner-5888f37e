@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Honey, Margaret cheats at bingo, so I swapped her dauber "
-    "for a glue stick. Pray for her, she's stuck to B-12. -Grandma"
+    "Honey, I won $37 off Father Mike at church-basement poker. "
+    "Confession's Saturday. He brings the cash, I bring the sins."
 )
 
 

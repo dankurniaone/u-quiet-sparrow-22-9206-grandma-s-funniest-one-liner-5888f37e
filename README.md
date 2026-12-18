@@ -7,8 +7,8 @@
 An entry for the make.fun bounty
 [Grandma's Funniest One-Liner](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e).
 
-`main.py` writes one grandma text, 118 characters, to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`. Margaret had it coming.
+`main.py` writes one grandma text, 119 characters, to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`. Father Mike had it coming.
 
 Run it with:
 
